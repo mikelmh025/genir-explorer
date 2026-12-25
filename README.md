@@ -56,6 +56,23 @@ Diji Yang, Minghao Liu, Chung-Hsiang Lo, Yi Zhang and James Davis. [GenIR: Gener
 
 The bundled generated JPEGs and dialogue fields come from [dyang39/GenIR, revision 255d7154](https://huggingface.co/datasets/dyang39/GenIR/tree/255d7154f0728c18227289ab6e5e6bed4e9bc438). The dataset card lists MIT. See [data credits](CREDITS.md) for individual sources and the separate photo licenses.
 
+## Citation
+
+```bibtex
+@inproceedings{yang2025genir,
+ author = {Yang, Diji and Liu, Minghao and Lo, Chung-Hsiang and Zhang, Yi and Davis, James},
+ booktitle = {Advances in Neural Information Processing Systems},
+ doi = {10.52202/085713-4579},
+ editor = {D. Belgrave and C. Zhang and H. Lin and R. Pascanu and P. Koniusz and M. Ghassemi and N. Chen},
+ pages = {137210--137239},
+ publisher = {Curran Associates, Inc.},
+ title = {{GenIR}: Generative Visual Feedback for Mental Image Retrieval},
+ url = {https://proceedings.neurips.cc/paper_files/paper/2025/file/c87da7d6ba0fb37236df181db9c2b8ff-Paper-Conference.pdf},
+ volume = {38, Main Conference},
+ year = {2025}
+}
+```
+
 ## License
 
 Original code is available under the [MIT License](LICENSE). The dialogue, generated frames and gallery photos retain their separate terms. See the [dataset notice](GENIR-DATA.txt) and [image credits](CREDITS.md).
